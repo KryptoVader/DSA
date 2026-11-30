@@ -1,5 +1,5 @@
 def uniquePaths(m, n):
-    dp = [[0 for _ in range(n)] for _ in range(m)]
+    dp = [[0 for _ in range(n)] for _ in range(m)]  ## SC = O(N*M)
 
     for i in range(m):
         dp[i][0] = 1
